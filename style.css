@@ -31,16 +31,15 @@ body {
 }
 
 #akira {
-    width:900px;
+    width:1000px;
     position:relative; 
-    top:120px;
-    right:90px;
-    animation: drive 2.5s infinite ease;
+    top:75px;
+    right:150px;
+    animation: drive 1.8s infinite ease; 
 }
 
 @keyframes drive {
-    0% {transform: scale(1) translate(0px,0px)}
-    50% {transform: scale(0.5) translate(10px,8px)}
-    55% {translate: (0px,20px);}
-    100% {transform: scale(0.5) translate(20px,20px)}
+    0% {transform: scale(1.5) translate(0px,0px)}
+    50% {transform: scale(0.4) translate(10px,5px)}
+    100% {transform: scale(0.4) translate(20px,4px)} 
 }
